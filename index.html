@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Seminar — a staged reading | Do Tell Theater</title>
-  <meta name="description" content="Do Tell Theater's staged reading of Seminar by Theresa Rebeck, planned for Saturday, December 5 at the Hobgoblin Playhouse, Los Angeles, has been cancelled. It will be rescheduled soon.">
-  <meta property="og:title" content="Cancelled: Seminar by Theresa Rebeck — a staged reading">
-  <meta property="og:description" content="The December 5 show has been cancelled and will be rescheduled soon. New date to be announced.">
+  <meta name="description" content="Do Tell Theater presents a staged reading of Seminar by Theresa Rebeck. Sunday, January 10. Doors 2:15 PM, show 2:30 PM at the Hobgoblin Playhouse, Los Angeles. Free to attend.">
+  <meta property="og:title" content="Seminar by Theresa Rebeck — a staged reading">
+  <meta property="og:description" content="Sunday, January 10 · Show 2:30 PM · Hobgoblin Playhouse, Los Angeles · Free to attend">
   <meta property="og:url" content="https://dotelltheater.com/">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://dotelltheater.com/og-logo.png">
@@ -22,11 +22,12 @@
     "description": "Do Tell Theater presents a staged reading of Seminar by Theresa Rebeck. Free to attend.",
     "url": "https://dotelltheater.com/",
     "image": "https://dotelltheater.com/og-logo.png",
-    "startDate": "2026-12-05T14:30:00-08:00",
-    "endDate": "2026-12-05T16:00:00-08:00",
-    "doorTime": "2026-12-05T14:15:00-08:00",
+    "startDate": "2027-01-10T14:30:00-08:00",
+    "endDate": "2027-01-10T16:00:00-08:00",
+    "doorTime": "2027-01-10T14:15:00-08:00",
     "duration": "PT1H30M",
-    "eventStatus": "https://schema.org/EventPostponed",
+    "eventStatus": "https://schema.org/EventRescheduled",
+    "previousStartDate": "2026-12-05T14:30:00-08:00",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
     "isAccessibleForFree": true,
     "location": {
@@ -45,6 +46,13 @@
       "@type": "Organization",
       "name": "Do Tell Theater",
       "url": "https://dotelltheater.com/"
+    },
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD",
+      "availability": "https://schema.org/InStock",
+      "url": "https://luma.com/exe6sn46"
     },
     "workPerformed": {
       "@type": "CreativeWork",
@@ -206,38 +214,53 @@
       color: var(--graphite);
     }
 
-    .notice {
-      margin-top: 2.5rem;
+    .add-cal {
+      margin: .5rem 0 0;
+      font-size: .875rem;
+    }
+
+    .row .add-cal a { color: var(--graphite); }
+
+    .row .moved {
+      margin: .35rem 0 0;
+      font-size: 1.5rem;
+    }
+
+    .seats {
+      margin: 0;
+      width: 100%;
       text-align: center;
     }
 
-    .notice .stamp {
+    .cta {
+      margin-top: 2.5rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: .75rem 1.5rem;
+    }
+
+    .button {
       display: inline-block;
-      margin: 0;
-      padding: .15em .45em .05em;
-      font-size: 3rem;
-      border: 3px solid var(--pencil);
-      border-radius: 4px;
-      transform: rotate(-3deg);
+      padding: .85rem 1.6rem;
+      background: var(--ink);
+      color: var(--paper);
+      font: inherit;
+      font-weight: 700;
+      text-decoration: none;
+      border-radius: 2px;
+      transition: background-color .15s;
     }
 
-    .notice .message { margin: 1rem 0 0; }
-
-    .row del {
-      color: var(--graphite);
-      text-decoration-color: var(--pencil);
-      text-decoration-thickness: 2px;
-    }
-
-    .row .tba {
-      margin: .5rem 0 0;
-      font-size: 1.6rem;
-    }
+    .button:hover { background: var(--pencil); }
 
     a:focus-visible {
       outline: 3px solid var(--pencil);
       outline-offset: 3px;
     }
+
+    .cta .note { font-size: 1.6rem; }
 
     footer {
       margin-top: 4.5rem;
@@ -257,9 +280,10 @@
       .page { box-shadow: none; min-height: 100vh; padding-top: 32px; }
       .presenter { margin-bottom: 2rem; }
       .kind { margin-top: 1rem; }
-      .notice { margin-top: 1.75rem; }
+      .cta { margin-top: 1.75rem; }
       .details { margin-top: 1.5rem; }
       .row { grid-template-columns: 1fr; gap: 0; }
+      .button { width: 100%; text-align: center; }
     }
   </style>
 </head>
@@ -271,18 +295,22 @@
     <p class="byline">by Theresa Rebeck</p>
     <p class="note kind">a staged reading</p>
 
-    <div class="notice">
-      <p class="note stamp">Cancelled</p>
-      <p class="message">The December 5 performance has been cancelled and will be rescheduled soon.</p>
+    <div class="cta">
+      <a class="button" href="https://luma.com/exe6sn46" target="_blank" rel="noopener">Reserve your seat</a>
+      <p class="seats">Free to attend. Seating is limited to 50.</p>
     </div>
 
     <dl class="details">
       <div class="row">
         <dt>When</dt>
         <dd>
-          <del>Saturday, December 5<br>Doors 2:15 PM<br>Show 2:30 PM</del>
-          <p class="note tba">New date coming soon</p>
+          Sunday, January 10<br>Doors 2:15 PM<br>Show 2:30 PM
+          <p class="note moved">rescheduled from December 5</p>
           <p class="runtime">Running time: 1 hour 30 minutes</p>
+          <p class="add-cal">
+            <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Seminar%20by%20Theresa%20Rebeck%20%E2%80%94%20a%20staged%20reading&amp;dates=20270110T141500/20270110T160000&amp;ctz=America/Los_Angeles&amp;location=Hobgoblin%20Playhouse%2C%201516%20N%20Gardner%20St%2C%20Los%20Angeles%2C%20CA%2090046&amp;details=Do%20Tell%20Theater%20presents%20a%20staged%20reading%20of%20Seminar%20by%20Theresa%20Rebeck.%20Doors%202%3A15%20PM%2C%20show%202%3A30%20PM%20(running%20time%201%20hour%2030%20minutes).%20Free%20to%20attend.%0Ahttps%3A%2F%2Fdotelltheater.com" target="_blank" rel="noopener">Add to Google Calendar</a><br>
+            <a href="seminar.ics">Add to Apple / Outlook</a>
+          </p>
         </dd>
       </div>
       <div class="row">

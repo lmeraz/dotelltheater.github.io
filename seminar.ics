@@ -22,10 +22,10 @@ END:DAYLIGHT
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:seminar-20261205@dotelltheater.com
-DTSTAMP:20261102T230000Z
-SEQUENCE:1
-DTSTART;TZID=America/Los_Angeles:20261205T141500
-DTEND;TZID=America/Los_Angeles:20261205T160000
+DTSTAMP:20261210T200000Z
+SEQUENCE:2
+DTSTART;TZID=America/Los_Angeles:20270110T141500
+DTEND;TZID=America/Los_Angeles:20270110T160000
 SUMMARY:Seminar by Theresa Rebeck — a staged reading
 LOCATION:Hobgoblin Playhouse\, 1516 N Gardner St\, Los Angeles\, CA 90046
 DESCRIPTION:Do Tell Theater presents a staged reading of Seminar by Theres
